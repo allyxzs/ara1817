@@ -1,0 +1,44 @@
+{
+  "destination": "Portugal (demo)",
+  "daysUntil": 45,
+  "stayDays": 12,
+  "passportMonthsValid": 18,
+  "documents": [
+    {
+      "name": "Passport",
+      "done": true,
+      "required": true,
+      "leadDays": 0
+    },
+    {
+      "name": "Visa / entry authorization",
+      "done": true,
+      "required": true,
+      "leadDays": 30
+    },
+    {
+      "name": "Travel insurance",
+      "done": false,
+      "required": true,
+      "leadDays": 7
+    },
+    {
+      "name": "Return ticket",
+      "done": true,
+      "required": true,
+      "leadDays": 0
+    },
+    {
+      "name": "Proof of funds",
+      "done": true,
+      "required": true,
+      "leadDays": 3
+    },
+    {
+      "name": "Vaccination record",
+      "done": false,
+      "required": false,
+      "leadDays": 14
+    }
+  ]
+}
